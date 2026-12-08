@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conheça a história da Carne de sol em Carlos Chagas, MG: a força da pecuária no Vale do Mucuri, a Estrada de Ferro Bahia-Minas e o título de Capital do Boi.">
+  <title>História da Carne de sol em Carlos Chagas, MG | Capital do Boi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Carne de Sol <span>Carlos Chagas · MG</span></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuNav" aria-label="Abrir menu">&#9776;</button>
+      <nav id="menuNav" class="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="historia.html" class="ativo" aria-current="page">História</a>
+        <a href="como-e-feita.html">Como é feita</a>
+        <a href="patrimonio.html">Patrimônio</a>
+        <a href="onde-encontrar.html">Onde comprar</a>
+        <a href="fontes.html">Fontes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="cabecalho-pagina">
+      <div class="container">
+        <span class="badge">Tradição & Cultura Regional</span>
+        <h1>História da Carne de sol em Carlos Chagas, MG</h1>
+        <p>Entenda como a pecuária do Vale do Mucuri transformou <strong>Carlos Chagas, MG</strong> na Capital do Boi e criou uma receita passada de geração em geração.</p>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container grid-duas-colunas">
+        <article class="artigo-texto">
+          <h2>Do campo para a mesa: uma tradição centenária</h2>
+          <p>
+            A fama da <strong>Carne de sol em Carlos Chagas, MG</strong> nasceu junto com o desenvolvimento econômico do Vale do Mucuri. Habitada originalmente pelos indígenas Botocudos, a região cresceu a partir do século XIX com a chegada de criadores de gado e com os trilhos da histórica <strong>Estrada de Ferro Bahia-Minas</strong>.
+          </p>
+          <p>
+            Emancipada em <time datetime="1938-12-17">17 de dezembro de 1938</time> (Decreto Estadual nº 148), Carlos Chagas rapidamente se destacou pela qualidade das pastagens e pela criação de gado de corte, conquistando com orgulho o título de <strong>"Capital do Boi"</strong>.
+          </p>
+
+          <h3>Como surgiu o costume de salgar a carne?</h3>
+          <p>
+            Antigamente, quando não havia energia elétrica nem geladeiras nas fazendas, os moradores precisavam conservar a carne fresca sem estragar no calor do Vale do Mucuri. A solução foi abrir a carne em mantas finas, aplicar uma leve camada de sal e deixá-la secar ao vento fresco e ao sereno. O resultado ficou tão saboroso que virou patrimônio gastronômico da cidade!
+          </p>
+
+          <div class="dados-ibge">
+            <h3>Carlos Chagas em Números (IBGE)</h3>
+            <ul>
+              <li><strong>Área do município:</strong> 3.202,984 km²</li>
+              <li><strong>População estimada:</strong> 18.717 habitantes (Censo 2022: 18.615)</li>
+              <li><strong>Rebanho bovino:</strong> Mais de 221.000 cabeças de gado (PPM/IBGE)</li>
+              <li><strong>Destaque turístico:</strong> Pedal da Carne de Sol (Rota Turística Bahia-Minas)</li>
+            </ul>
+          </div>
+        </article>
+
+        <aside class="coluna-lateral">
+          <figure class="foto-card">
+            <img
+              id="fotoGado"
+              src="gado.jpg"
+              alt="Rebanho de gado bovino reunido no curral representando a pecuária de Carlos Chagas, MG"
+            >
+            <figcaption>Os rebanhos bovinos de Carlos Chagas, MG garantem cortes selecionados e frescos.</figcaption>
+          </figure>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <div>
+        <p><strong>Carne de sol em Carlos Chagas, MG</strong> · Projeto Escolar · 1º Ano</p>
+        <p>Prof. André Gomes · <a href="fontes.html">Fontes e Referências</a></p>
+      </div>
+      <div class="escola-secreta" tabindex="0" role="button" aria-label="Brasão discreto da Escola Estadual Dr. João Beraldo" title="Escola Estadual Dr. João Beraldo - Carlos Chagas, MG">
+        <span class="brasao-svg" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/>
+            <path d="M8 11h8M12 7v9"/>
+          </svg>
+        </span>
+        <span class="escola-legenda">E.E. Dr. João Beraldo</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const img = document.getElementById("fotoGado");
+      if (!img) return;
+      const tentativas = ["gado.jpeg", "gado.png", "gado.webp", "gado.jpg.jpg", "gado.png.png"];
+      let indice = 0;
+
+      img.onerror = function () {
+        if (indice < tentativas.length) {
+          img.src = tentativas[indice];
+          indice++;
+        } else {
+          img.onerror = null;
+          img.src = "https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=85";
+        }
+      };
+    })();
+  </script>
+  <script src="java.js"></script>
+</body>
+</html>

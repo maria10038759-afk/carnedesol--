@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Onde comprar e comer carne de sol em Carlos Chagas, MG: açougues tradicionais, feira livre, endereços no Google Maps e calculadora de quantidade.">
+  <title>Onde comprar Carne de sol em Carlos Chagas, MG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Carne de Sol <span>Carlos Chagas · MG</span></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuNav" aria-label="Abrir menu">&#9776;</button>
+      <nav id="menuNav" class="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="historia.html">História</a>
+        <a href="como-e-feita.html">Como é feita</a>
+        <a href="patrimonio.html">Patrimônio</a>
+        <a href="onde-encontrar.html" class="ativo" aria-current="page">Onde comprar</a>
+        <a href="fontes.html">Fontes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="cabecalho-pagina">
+      <div class="container">
+        <span class="badge">Guia de Compra & Gastronomia</span>
+        <h1>Onde encontrar carne de sol em Carlos Chagas, MG</h1>
+        <p>Escolha onde garantir a sua manta fresca para levar para casa ou saborear um prato típico de <strong>Carne de sol em Carlos Chagas, MG</strong>.</p>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container">
+        <div class="filtro-barra" role="group" aria-label="Filtrar locais">
+          <button class="filtro-btn ativo" data-filtro="todos">Todos os pontos</button>
+          <button class="filtro-btn" data-filtro="acougue">Açougues</button>
+          <button class="filtro-btn" data-filtro="feira">Feira e Restaurantes</button>
+        </div>
+
+        <div class="cards-grid" id="listaLocais">
+          <article class="card local-card" data-categoria="acougue">
+            <span class="tag-local">Açougue · Centro</span>
+            <h3>Carnes Reis</h3>
+            <address>R. Marechal Deodoro, loja 18, Centro, Carlos Chagas - MG</address>
+            <p>Cortes bovinos selecionados e carne de sol serenada pronta para levar para casa e fazer na chapa.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=R.+Marechal+Deodoro+18+Carlos+Chagas+MG" target="_blank" rel="noopener noreferrer" class="btn btn-primario btn-pequeno">Traçar rota no Maps</a>
+          </article>
+
+          <article class="card local-card" data-categoria="acougue">
+            <span class="tag-local">Açougue · Bairro Juá</span>
+            <h3>Açougue Modelo</h3>
+            <address>Rua 149, Bairro Juá, Carlos Chagas - MG</address>
+            <p>Tradição no bairro Juá com mantas frescas de carne de sol preparadas artesanalmente todos os dias.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Rua+149+Bairro+Jua+Carlos+Chagas+MG" target="_blank" rel="noopener noreferrer" class="btn btn-primario btn-pequeno">Traçar rota no Maps</a>
+          </article>
+
+          <article class="card local-card" data-categoria="feira">
+            <span class="tag-local">Feira & Restaurantes</span>
+            <h3>Feira Livre Municipal e Restaurantes Locais</h3>
+            <address>Região Central, Carlos Chagas - MG</address>
+            <p>Produtores locais e restaurantes tradicionais servindo carne de sol na chapa com mandioca e manteiga de garrafa.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Centro+Carlos+Chagas+MG" target="_blank" rel="noopener noreferrer" class="btn btn-primario btn-pequeno">Traçar rota no Maps</a>
+          </article>
+        </div>
+
+        <div class="calculadora-box" aria-labelledby="titulo-calc">
+          <div>
+            <span class="badge">Planeje sua compra</span>
+            <h2 id="titulo-calc">Quantos quilos de carne de sol comprar?</h2>
+            <p>Vai reunir a família ou os amigos? Informe o número de pessoas e descubra a quantidade ideal para encomendar no açougue:</p>
+          </div>
+          <div class="calc-controles">
+            <label for="qtdPessoas">Número de pessoas:</label>
+            <input type="number" id="qtdPessoas" min="1" max="100" value="4">
+            <button type="button" id="calcularCarneBtn" class="btn btn-primario">Calcular quantidade</button>
+            <p id="resultadoCarne" class="resultado-calc">Para <strong>4 pessoas</strong>, recomendamos encomendar cerca de <strong>1,2 kg</strong> de carne de sol.</p>
+          </div>
+        </div>
+
+        <figure class="foto-card banner-foto-local">
+          <img
+            id="fotoLocal"
+            src="local.jpg"
+            alt="Prato farto de carne de sol assada com acompanhamentos típicos em restaurante de Carlos Chagas, MG"
+          >
+          <figcaption>Carne de sol servida com acompanhamentos tradicionais em Carlos Chagas, MG.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="secao secao-clara" aria-labelledby="titulo-pratos">
+      <div class="container">
+        <h2 id="titulo-pratos">Pratos típicos com carne de sol em Carlos Chagas</h2>
+        <div class="pratos-grid">
+          <article class="prato-item">
+            <h3>1. Na Chapa com Mandioca</h3>
+            <p>Acebolada na manteiga de garrafa acompanhada de mandioca cozida ou frita bem sequinha.</p>
+          </article>
+          <article class="prato-item">
+            <h3>2. Arroz de Carne de Sol</h3>
+            <p>Arroz soltinho cozido junto com cubos de carne de sol dourada, alho e cheiro-verde.</p>
+          </article>
+          <article class="prato-item">
+            <h3>3. Paçoca Tradicional</h3>
+            <p>Carne de sol frita e triturada com farinha de mandioca torrada e cebola caramelizada.</p>
+          </article>
+          <article class="prato-item">
+            <h3>4. Escondidinho Cremoso</h3>
+            <p>Purê de mandioca gratinado recheado com carne de sol desfiada e requeijão.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <div>
+        <p><strong>Carne de sol em Carlos Chagas, MG</strong> · Projeto Escolar · 1º Ano</p>
+        <p>Prof. André Gomes · <a href="fontes.html">Fontes e Referências</a></p>
+      </div>
+      <div class="escola-secreta" tabindex="0" role="button" aria-label="Brasão discreto da Escola Estadual Dr. João Beraldo" title="Escola Estadual Dr. João Beraldo - Carlos Chagas, MG">
+        <span class="brasao-svg" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/>
+            <path d="M8 11h8M12 7v9"/>
+          </svg>
+        </span>
+        <span class="escola-legenda">E.E. Dr. João Beraldo</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const img = document.getElementById("fotoLocal");
+      if (!img) return;
+      const tentativas = ["local.jpeg", "local.png", "local.webp", "foto-local.jpg", "foto-local.png", "local.jpg.jpg"];
+      let indice = 0;
+
+      img.onerror = function () {
+        if (indice < tentativas.length) {
+          img.src = tentativas[indice];
+          indice++;
+        } else {
+          img.onerror = null;
+          img.src = "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1100&q=85";
+        }
+      };
+    })();
+  </script>
+  <script src="java.js"></script>
+</body>
+</html>
