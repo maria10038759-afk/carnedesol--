@@ -16,7 +16,8 @@
         <a href="index.html">Início</a>
         <a href="historia.html">História</a>
         <a href="como-e-feita.html">Como é feita</a>
-        <a href="patrimonio.html">Patrimônio</a>
+        <a href="patrimonio-imaterial.html">Patrimônio Imaterial</a>
+        <a href="patrimonio-material.html">Patrimônio Material</a>
         <a href="onde-encontrar.html" class="ativo" aria-current="page">Onde comprar</a>
         <a href="fontes.html">Fontes</a>
       </nav>
@@ -112,6 +113,11 @@
             <p>Purê de mandioca gratinado recheado com carne de sol desfiada e requeijão.</p>
           </article>
         </div>
+
+        <div class="logo-abaixo-tabela">
+          <img class="img-logo-escola" src="logo-escola.png" alt="Logo da Escola Estadual Doutor João Beraldo">
+          <span>E. E. Doutor João Beraldo · Carlos Chagas - MG</span>
+        </div>
       </div>
     </section>
   </main>
@@ -123,7 +129,7 @@
         <p>Prof. André Gomes · <a href="fontes.html">Fontes e Referências</a></p>
       </div>
       <div class="escola-rodape">
-        <img src="logo-escola.png" alt="Logo E. E. Doutor João Beraldo">
+        <img class="img-logo-escola" src="logo-escola.png" alt="Logo E. E. Doutor João Beraldo">
         <span>E. E. Doutor João Beraldo</span>
       </div>
     </div>
@@ -146,6 +152,18 @@
         }
       };
     })();
+
+    document.querySelectorAll(".img-logo-escola").forEach(function (img) {
+      const tentativas = ["logo-escola.jpg", "logo-escola.jpeg", "logo.png", "logo.jpg", "escola.png", "escola.jpg"];
+      let i = 0;
+      img.onerror = function () {
+        if (i < tentativas.length) {
+          img.src = tentativas[i++];
+        } else {
+          img.onerror = null;
+        }
+      };
+    });
   </script>
   <script src="java.js"></script>
 </body>
