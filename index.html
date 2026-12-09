@@ -38,7 +38,8 @@
         <a href="index.html" class="ativo" aria-current="page">Início</a>
         <a href="historia.html">História</a>
         <a href="como-e-feita.html">Como é feita</a>
-        <a href="patrimonio.html">Patrimônio</a>
+        <a href="patrimonio-imaterial.html">Patrimônio Imaterial</a>
+        <a href="patrimonio-material.html">Patrimônio Material</a>
         <a href="onde-encontrar.html">Onde comprar</a>
         <a href="fontes.html">Fontes</a>
       </nav>
@@ -99,6 +100,11 @@
             <p>Com um dos maiores rebanhos bovinos de Minas Gerais (mais de 221 mil cabeças de gado segundo o IBGE), Carlos Chagas garante matéria-prima fresca todos os dias.</p>
           </article>
         </div>
+
+        <div class="logo-abaixo-tabela">
+          <img class="img-logo-escola" src="logo-escola.png" alt="Logo da Escola Estadual Doutor João Beraldo">
+          <span>Projeto Escolar · E. E. Doutor João Beraldo · Carlos Chagas - MG</span>
+        </div>
       </div>
     </section>
 
@@ -106,7 +112,7 @@
       <div class="container cta-box">
         <div>
           <h2 id="titulo-cta">Vai fazer um almoço especial ou churrasco?</h2>
-          <p>Descra os açougues tradicionais, a feira livre e os restaurantes de Carlos Chagas, MG onde você encontra mantas fresquinhas hoje mesmo.</p>
+          <p>Descubra os açougues tradicionais, a feira livre e os restaurantes de Carlos Chagas, MG onde você encontra mantas fresquinhas hoje mesmo.</p>
         </div>
         <a href="onde-encontrar.html" class="btn btn-claro">Ver lista de locais e mapas</a>
       </div>
@@ -120,12 +126,25 @@
         <p>Prof. André Gomes · <a href="fontes.html">Fontes e Referências</a></p>
       </div>
       <div class="escola-rodape">
-        <img src="logo-escola.png" alt="Logo E. E. Doutor João Beraldo">
+        <img class="img-logo-escola" src="logo-escola.png" alt="Logo E. E. Doutor João Beraldo">
         <span>E. E. Doutor João Beraldo</span>
       </div>
     </div>
   </footer>
 
+  <script>
+    document.querySelectorAll(".img-logo-escola").forEach(function (img) {
+      const tentativas = ["logo-escola.jpg", "logo-escola.jpeg", "logo.png", "logo.jpg", "escola.png", "escola.jpg"];
+      let i = 0;
+      img.onerror = function () {
+        if (i < tentativas.length) {
+          img.src = tentativas[i++];
+        } else {
+          img.onerror = null;
+        }
+      };
+    });
+  </script>
   <script src="java.js"></script>
 </body>
 </html>
