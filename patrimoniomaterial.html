@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Patrimônio Material da Carne de sol em Carlos Chagas, MG: açougues históricos, fazendas pecuárias, Estrada de Ferro Bahia-Minas e utensílios tradicionais.">
+  <title>Patrimônio Material | Carne de sol em Carlos Chagas, MG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Carne de Sol <span>Carlos Chagas · MG</span></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuNav" aria-label="Abrir menu">&#9776;</button>
+      <nav id="menuNav" class="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="historia.html">História</a>
+        <a href="como-e-feita.html">Como é feita</a>
+        <a href="patrimonio-imaterial.html">Patrimônio Imaterial</a>
+        <a href="patrimonio-material.html" class="ativo" aria-current="page">Patrimônio Material</a>
+        <a href="onde-encontrar.html">Onde comprar</a>
+        <a href="fontes.html">Fontes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="cabecalho-pagina">
+      <div class="container">
+        <span class="badge">Lugares, Construções e Objetos · IPHAN</span>
+        <h1>Patrimônio Material de Carlos Chagas</h1>
+        <p>Explore os bens físicos, espaços históricos e instrumentos concretos ligados à história da pecuária e da <strong>Carne de sol em Carlos Chagas, MG</strong>.</p>
+        <div class="atalhos-patrimonio">
+          <a href="patrimonio-imaterial.html" class="btn btn-secundario">&larr; Ver também: Patrimônio Imaterial</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container">
+        <article class="patrimonio-bloco material">
+          <span class="badge">Bens Concretos · Vale do Mucuri</span>
+          <div class="patrimonio-cabecalho">
+            <div class="icone-card" aria-hidden="true">&#127963;</div>
+            <h2>O que é Patrimônio Material?</h2>
+          </div>
+          <p>
+            Segundo o Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN), o <strong>Patrimônio Material</strong> compreende os bens palpáveis — imóveis, espaços urbanos, paisagens culturais e objetos — relacionados à história produtiva de <strong>Carlos Chagas, MG</strong>:
+          </p>
+          <ul class="patrimonio-lista">
+            <li>
+              <strong>Espaços tradicionais de comércio</strong>
+              Os açougues históricos da cidade, os casarões antigos do Centro e a área da Feira Livre Municipal.
+            </li>
+            <li>
+              <strong>Marcos da formação pecuária</strong>
+              As antigas fazendas de criação de gado e os vestígios físicos da histórica <em>Estrada de Ferro Bahia-Minas</em>.
+            </li>
+            <li>
+              <strong>Instrumentos de trabalho</strong>
+              Facas de desossa, gancheiras, balanças antigas, mesas de corte e as chapas de ferro usadas no preparo.
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao secao-clara" aria-labelledby="titulo-tabela-material">
+      <div class="container">
+        <h2 id="titulo-tabela-material">Bens Materiais Ligados à Tradição Local</h2>
+        <div class="tabela-wrapper">
+          <table class="tabela">
+            <thead>
+              <tr>
+                <th scope="col">Tipo de Bem</th>
+                <th scope="col">Exemplos em Carlos Chagas, MG</th>
+                <th scope="col">Importância Histórica</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Arquitetura e Espaços</strong></td>
+                <td>Açougues tradicionais, casarões do Centro e Feira Livre.</td>
+                <td>Pontos históricos de encontro, comércio e abastecimento.</td>
+              </tr>
+              <tr>
+                <td><strong>Infraestrutura Histórica</strong></td>
+                <td>Fazendas pecuárias e marcos da Estrada de Ferro Bahia-Minas.</td>
+                <td>Base econômica que consolidou Carlos Chagas como Capital do Boi.</td>
+              </tr>
+              <tr>
+                <td><strong>Utensílios e Objetos</strong></td>
+                <td>Gancheiras, facas de manteamento, mesas de corte e chapas de ferro.</td>
+                <td>Ferramentas essenciais para o preparo artesanal e culinário.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="logo-abaixo-tabela">
+          <img class="img-logo-escola" src="logo-escola.png" alt="Logo da Escola Estadual Doutor João Beraldo">
+          <span>E. E. Doutor João Beraldo · Carlos Chagas - MG</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <div>
+        <p><strong>Carne de sol em Carlos Chagas, MG</strong> · Projeto Escolar · 1º Ano</p>
+        <p>Prof. André Gomes · <a href="fontes.html">Fontes e Referências</a></p>
+      </div>
+      <div class="escola-rodape">
+        <img class="img-logo-escola" src="logo-escola.png" alt="Logo E. E. Doutor João Beraldo">
+        <span>E. E. Doutor João Beraldo</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll(".img-logo-escola").forEach(function (img) {
+      const tentativas = ["logo-escola.jpg", "logo-escola.jpeg", "logo.png", "logo.jpg", "escola.png", "escola.jpg"];
+      let i = 0;
+      img.onerror = function () {
+        if (i < tentativas.length) {
+          img.src = tentativas[i++];
+        } else {
+          img.onerror = null;
+        }
+      };
+    });
+  </script>
+  <script src="java.js"></script>
+</body>
+</html>
