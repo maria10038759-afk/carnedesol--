@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Patrimônio Imaterial da Carne de sol em Carlos Chagas, MG: o saber-fazer artesanal, receitas tradicionais e festas do Vale do Mucuri.">
+  <title>Patrimônio Imaterial | Carne de sol em Carlos Chagas, MG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Carne de Sol <span>Carlos Chagas · MG</span></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuNav" aria-label="Abrir menu">&#9776;</button>
+      <nav id="menuNav" class="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="historia.html">História</a>
+        <a href="como-e-feita.html">Como é feita</a>
+        <a href="patrimonio-imaterial.html" class="ativo" aria-current="page">Patrimônio Imaterial</a>
+        <a href="patrimonio-material.html">Patrimônio Material</a>
+        <a href="onde-encontrar.html">Onde comprar</a>
+        <a href="fontes.html">Fontes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="cabecalho-pagina">
+      <div class="container">
+        <span class="badge">Saberes, Práticas e Receitas · IPHAN</span>
+        <h1>Patrimônio Imaterial de Carlos Chagas</h1>
+        <p>Conheça os conhecimentos vivos, técnicas artesanais e celebrações que mantêm viva a tradição da <strong>Carne de sol em Carlos Chagas, MG</strong>.</p>
+        <div class="atalhos-patrimonio">
+          <a href="patrimonio-material.html" class="btn btn-secundario">Ver também: Patrimônio Material &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container">
+        <article class="patrimonio-bloco imaterial">
+          <span class="badge">Cultura Viva · Vale do Mucuri</span>
+          <div class="patrimonio-cabecalho">
+            <div class="icone-card" aria-hidden="true">&#129309;</div>
+            <h2>O que é Patrimônio Imaterial?</h2>
+          </div>
+          <p>
+            Segundo o Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN), o <strong>Patrimônio Imaterial</strong> reúne as práticas, representações, expressões, conhecimentos e técnicas transmitidos de geração em geração entre as famílias e trabalhadores de <strong>Carlos Chagas, MG</strong>:
+          </p>
+          <ul class="patrimonio-lista">
+            <li>
+              <strong>Saber-fazer artesanal</strong>
+              A habilidade de abrir a carne em mantas finas, acertar a salga suave (3% a 5%) e controlar o ponto exato de secagem à sombra.
+            </li>
+            <li>
+              <strong>Tradição culinária familiar</strong>
+              As receitas típicas servidas nas casas e restaurantes, como a carne de sol na chapa com mandioca, manteiga de garrafa e a paçoca pilada.
+            </li>
+            <li>
+              <strong>Celebrações e convivência</strong>
+              Eventos culturais e esportivos da cidade, como o <em>Pedal da Carne de Sol</em>, além da troca de saberes na Feira Livre Municipal.
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao secao-clara" aria-labelledby="titulo-tabela-imaterial">
+      <div class="container">
+        <h2 id="titulo-tabela-imaterial">Expressões do Patrimônio Imaterial Local</h2>
+        <div class="tabela-wrapper">
+          <table class="tabela">
+            <thead>
+              <tr>
+                <th scope="col">Categoria (IPHAN)</th>
+                <th scope="col">Manifestação em Carlos Chagas, MG</th>
+                <th scope="col">Como é transmitido</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Saberes e Ofícios</strong></td>
+                <td>Corte em manta, salga leve (3% a 5%) e cura arejada.</td>
+                <td>Aprendizado prático entre açougueiros e produtores locais.</td>
+              </tr>
+              <tr>
+                <td><strong>Gastronomia Típica</strong></td>
+                <td>Carne de sol na chapa com mandioca e paçoca tradicional.</td>
+                <td>Receitas de família passadas entre gerações.</td>
+              </tr>
+              <tr>
+                <td><strong>Celebrações</strong></td>
+                <td>Pedal da Carne de Sol e encontros na Feira Livre.</td>
+                <td>Convivência comunitária e turismo cultural.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="logo-abaixo-tabela">
+          <img class="img-logo-escola" src="logo-escola.png" alt="Logo da Escola Estadual Doutor João Beraldo">
+          <span>E. E. Doutor João Beraldo · Carlos Chagas - MG</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <div>
+        <p><strong>Carne de sol em Carlos Chagas, MG</strong> · Projeto Escolar · 1º Ano</p>
+        <p>Prof. André Gomes · <a href="fontes.html">Fontes e Referências</a></p>
+      </div>
+      <div class="escola-rodape">
+        <img class="img-logo-escola" src="logo-escola.png" alt="Logo E. E. Doutor João Beraldo">
+        <span>E. E. Doutor João Beraldo</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll(".img-logo-escola").forEach(function (img) {
+      const tentativas = ["logo-escola.jpg", "logo-escola.jpeg", "logo.png", "logo.jpg", "escola.png", "escola.jpg"];
+      let i = 0;
+      img.onerror = function () {
+        if (i < tentativas.length) {
+          img.src = tentativas[i++];
+        } else {
+          img.onerror = null;
+        }
+      };
+    });
+  </script>
+  <script src="java.js"></script>
+</body>
+</html>
